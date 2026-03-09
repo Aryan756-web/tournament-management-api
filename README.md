@@ -1,6 +1,6 @@
 # Tournament Management Backend API
 
-A backend system built with **Node.js, Express, and MySQL** for managing gaming tournaments.  
+A backend system built with Node.js, Express, and MySQL for managing gaming tournaments.  
 This project demonstrates REST API development, JWT authentication, middleware usage, and relational database design.
 
 ## Features
