@@ -23,23 +23,23 @@ This project demonstrates REST API development, JWT authentication, middleware u
 ## Project Structure
 
 tournament-management-api
-│
-├── config
-│ └── db.js
-│
-├── controllers
-│ ├── authController.js
-│ └── tournamentController.js
-│
-├── middleware
-│ └── authMiddleware.js
-│
-├── routes
-│ ├── authRoutes.js
-│ └── tournamentRoutes.js
-│
-├── server.js
-└── package.json
+|
+|--config
+  |--db.js
+|
+|--controllers
+  |--authController.js
+  |--tournamentController.js
+|
+|--middleware
+  |--authMiddleware.js
+|
+|--routes
+  |--authRoutes.js
+  |--tournamentRoutes.js
+|
+|--server.js
+|--package.json
 
 
 ## API Endpoints
