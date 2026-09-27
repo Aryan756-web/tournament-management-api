@@ -6,7 +6,8 @@ const verifyToken = require("../middleware/authMiddleware");
 const { 
   createTournament,
   getTournaments,
-  joinTournament
+  joinTournament,
+  getParticipants
 } = require("../controllers/tournamentController");
 
 router.post("/create", verifyToken, createTournament);
@@ -14,5 +15,7 @@ router.post("/create", verifyToken, createTournament);
 router.get("/", getTournaments);
 
 router.post("/join", verifyToken, joinTournament);
+
+router.get("/:id/participants", getParticipants);
 
 module.exports = router;
